@@ -493,7 +493,7 @@ function configurarTienda() {
       ['WHATSAPP', '8365-5378', 'WhatsApp para consultas (botón de la tienda).'],
       ['WHATSAPP_NOMBRE', 'Antonio Rodríguez', 'Nombre del contacto de WhatsApp.'],
       ['ENVIAR_CORREO_RESERVADO', true, 'Marcado = al pasar un pedido a "Reservado" se le avisa al cliente que ya puede retirar.'],
-      ['URL_TIENDA', 'https://escorpionescomercial.github.io/tienda/', 'Dirección pública de la tienda (para el escudo en los correos).']
+      ['URL_TIENDA', 'https://tiendaescorpiones.github.io/', 'Dirección pública de la tienda (para el escudo en los correos).']
     ];
     // Texto plano para que Sheets no convierta los teléfonos en fechas o números
     hc.getRange(1, 1, cfg.length, 3).setNumberFormat('@');

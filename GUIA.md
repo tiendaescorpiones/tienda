@@ -82,7 +82,7 @@ También se crea en tu Drive la carpeta **Tienda Escorpiones / Comprobantes SINP
 
 ## Paso 5 · Conectar la tienda con el backend
 
-1. En GitHub, abrí el repositorio **EscorpionesComercial/tienda** y entrá al archivo **`app.js`**.
+1. En GitHub, abrí el repositorio **tiendaescorpiones/tiendaescorpiones.github.io** y entrá al archivo **`app.js`**.
 2. Tocá el ícono del **lápiz ✏️** (Edit this file).
 3. Cerca de la línea 15 está:
    ```js
@@ -102,7 +102,7 @@ pedidos **no se registran**.
 1. En el repositorio, **Settings → Pages** (menú de la izquierda).
 2. En "Build and deployment": Source **Deploy from a branch**, Branch **main**, carpeta **/ (root)** → **Save**.
 3. Esperá 1–2 minutos y recargá. Arriba aparece: *Your site is live at*
-   **https://escorpionescomercial.github.io/tienda/**
+   **https://tiendaescorpiones.github.io/**
 
 Cada cambio que guardes en GitHub se publica solo en 1–2 minutos.
 

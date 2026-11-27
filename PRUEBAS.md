@@ -10,7 +10,7 @@ Para las compras de prueba hacé un SINPE real de bajo monto, o subí cualquier 
 - [ ] Abrir la URL `/exec` en el navegador muestra `{"ok":true,…}` con los productos.
 - [ ] Esa respuesta **no** contiene nombres, cédulas, teléfonos ni correos de clientes (solo el catálogo).
 - [ ] Menú **Tienda → Enviar correo de prueba**: llega el correo con los colores del club y el escudo.
-- [ ] La tienda abre en `https://escorpionescomercial.github.io/tienda/` y **no** muestra la franja de "Modo demostración".
+- [ ] La tienda abre en `https://tiendaescorpiones.github.io/` y **no** muestra la franja de "Modo demostración".
 
 ## B. Catálogo
 - [ ] Se ven todos los productos activos con foto, nombre, precio en formato `₡20.000`.
