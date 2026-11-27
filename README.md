@@ -1,4 +1,4 @@
-# Tienda oficial · Escorpiones de Belén
+# Tienda oficial · Escorpiones FC
 
 Tienda web de merch del club (Escorpiones S.A.D., Primera División de Costa Rica).
 

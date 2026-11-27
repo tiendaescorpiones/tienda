@@ -70,7 +70,7 @@ Para las compras de prueba hacé un SINPE real de bajo monto, o subí cualquier 
 - [ ] Al volver la conexión, enviar de nuevo funciona.
 
 ## I. Compartir y SEO
-- [ ] Mandar el link por WhatsApp: se ve la tarjeta azul con el escudo y "Tienda Oficial · Escorpiones de Belén".
+- [ ] Mandar el link por WhatsApp: se ve la tarjeta azul con el escudo y "Tienda Oficial · Escorpiones FC".
 - [ ] Probar el link en <https://www.opengraph.xyz/> (vista previa de Facebook/Instagram).
 - [ ] El ícono de la pestaña es el escudo.
 

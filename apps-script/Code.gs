@@ -397,10 +397,10 @@ function correoCliente_(p, cfg) {
     bloqueRetiro_(cfg);
   MailApp.sendEmail({
     to: p.cliente.correo,
-    subject: 'Recibimos tu pedido ' + p.numero + ' · Tienda Escorpiones de Belén',
+    subject: 'Recibimos tu pedido ' + p.numero + ' · Tienda Escorpiones FC',
     htmlBody: plantilla_('Recibimos tu pedido', cuerpo, cfg),
     replyTo: String(cfg.CORREO_NOTIFICACION || ''),
-    name: 'Tienda Escorpiones de Belén'
+    name: 'Tienda Escorpiones FC'
   });
 }
 
@@ -419,7 +419,7 @@ function correoPagoVerificado_(p, cfg) {
     subject: '✅ Pago verificado · Pedido ' + p.numero + ' listo para retirar',
     htmlBody: plantilla_('¡Ya podés retirar!', cuerpo, cfg),
     replyTo: String(cfg.CORREO_NOTIFICACION || ''),
-    name: 'Tienda Escorpiones de Belén'
+    name: 'Tienda Escorpiones FC'
   });
 }
 
@@ -430,8 +430,8 @@ function plantilla_(titulo, cuerpo, cfg) {
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#eef2f9;padding:24px 12px"><tr><td align="center">' +
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border-radius:14px;overflow:hidden">' +
     '<tr><td style="background:' + AZUL + ';padding:24px;text-align:center">' +
-    (cfg.URL_TIENDA ? '<img src="' + escudo + '" alt="Escorpiones de Belén" width="64" style="display:block;margin:0 auto 10px;height:auto">' : '') +
-    '<div style="color:' + AMARILLO + ';font-size:12px;letter-spacing:2px;font-weight:bold;text-transform:uppercase">Tienda oficial · Escorpiones de Belén</div>' +
+    (cfg.URL_TIENDA ? '<img src="' + escudo + '" alt="Escorpiones FC" width="64" style="display:block;margin:0 auto 10px;height:auto">' : '') +
+    '<div style="color:' + AMARILLO + ';font-size:12px;letter-spacing:2px;font-weight:bold;text-transform:uppercase">Tienda oficial · Escorpiones FC</div>' +
     '<div style="color:#ffffff;font-size:22px;font-weight:bold;margin-top:6px">' + esc_(titulo) + '</div></td></tr>' +
     '<tr><td style="height:6px;background:' + CELESTE + '"></td></tr>' +
     '<tr><td style="padding:24px">' + cuerpo + '</td></tr>' +
@@ -488,7 +488,7 @@ function configurarTienda() {
       ['CORREO_NOTIFICACION', 'antonio@scorpionacademy.org', 'Correo que recibe el aviso de cada pedido nuevo.'],
       ['UMBRAL_POCAS_UNIDADES', 5, 'Con este stock o menos se muestra "¡Quedan pocas unidades!".'],
       ['RETIRO_LUGAR', 'Polideportivo de Belén', 'Lugar de retiro.'],
-      ['RETIRO_HORARIO', 'Coordinamos el día y la hora por WhatsApp.', 'Horario de retiro (se muestra en la tienda y en los correos). EDITAR.'],
+      ['RETIRO_HORARIO', 'Lunes a viernes: de 9:00 a.m. a 12:00 p.m. y de 2:00 p.m. a 6:00 p.m.', 'Horario de retiro (se muestra en la tienda y en los correos).'],
       ['RETIRO_INDICACIONES', 'Te avisamos por correo cuando tu pago esté verificado.', 'Indicaciones extra para el retiro.'],
       ['WHATSAPP', '8365-5378', 'WhatsApp para consultas (botón de la tienda).'],
       ['WHATSAPP_NOMBRE', 'Antonio Rodríguez', 'Nombre del contacto de WhatsApp.'],
@@ -513,14 +513,14 @@ function configurarTienda() {
     var d = 'img/productos/';
     var prods = [
       ENCABEZADOS_PRODUCTOS,
-      ['gorra-blanca', 'Gorra blanca · escudo amarillo', g, 'Única', 20000, 11, d + 'gorra-blanca.webp', true, 'Blanca con visera azul y cordón.'],
-      ['gorra-negra', 'Gorra negra deportiva · escudo amarillo', g, 'Única', 20000, 10, d + 'gorra-negra.webp', true, 'Negra / gris oxford, perforada.'],
-      ['gorra-blanca-total', 'Gorra toda blanca · escudo azul', g, 'Única', 20000, 12, d + 'gorra-blanca-total.webp', true, 'Blanca, cordón rojo y azul.'],
-      ['gorra-crema', 'Gorra crema · escudo azul', g, 'Única', 20000, 10, d + 'gorra-crema.webp', true, 'Crema con visera azul.'],
-      ['gorra-azul', 'Gorra azul · escudo amarillo', g, 'Única', 20000, 11, d + 'gorra-azul.webp', true, 'Azul acero, Flexfit talla S/M.'],
-      ['gorra-negra-lona', 'Gorra negra de lona · escudo amarillo', g, 'Única', 20000, 11, d + 'gorra-negra-lona.webp', true, 'Negra, tela de algodón.'],
-      ['gorra-trucker', 'Gorra trucker · escudo azul', g, 'Única', 20000, 12, d + 'gorra-trucker.webp', true, 'Azul con malla crema, snapback.'],
-      ['gorra-negra-escudo-azul', 'Gorra negra deportiva · escudo azul', g, 'Única', 20000, 12, d + 'gorra-negra-escudo-azul.webp', true, 'Negra, perforada.']
+      ['gorra-blanca', 'Gorra blanca · escudo amarillo', g, 'Única', 20000, 0, d + 'gorra-blanca.webp', true, 'Blanca con visera azul y cordón.'],
+      ['gorra-negra', 'Gorra negra deportiva · escudo amarillo', g, 'Única', 20000, 0, d + 'gorra-negra.webp', true, 'Negra / gris oxford, perforada.'],
+      ['gorra-blanca-total', 'Gorra toda blanca · escudo azul', g, 'Única', 20000, 0, d + 'gorra-blanca-total.webp', true, 'Blanca, cordón rojo y azul.'],
+      ['gorra-crema', 'Gorra crema · escudo azul', g, 'Única', 20000, 0, d + 'gorra-crema.webp', true, 'Crema con visera azul.'],
+      ['gorra-azul', 'Gorra azul · escudo amarillo', g, 'Única', 20000, 0, d + 'gorra-azul.webp', true, 'Azul acero, Flexfit talla S/M.'],
+      ['gorra-negra-lona', 'Gorra negra de lona · escudo amarillo', g, 'Única', 20000, 0, d + 'gorra-negra-lona.webp', true, 'Negra, tela de algodón.'],
+      ['gorra-trucker', 'Gorra trucker · escudo azul', g, 'Única', 20000, 0, d + 'gorra-trucker.webp', true, 'Azul con malla crema, snapback.'],
+      ['gorra-negra-escudo-azul', 'Gorra negra deportiva · escudo azul', g, 'Única', 20000, 0, d + 'gorra-negra-escudo-azul.webp', true, 'Negra, perforada.']
     ];
     hp.getRange(1, 1, prods.length, prods[0].length).setValues(prods);
     estiloEncabezado_(hp, ENCABEZADOS_PRODUCTOS.length);

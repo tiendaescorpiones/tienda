@@ -1,5 +1,5 @@
 /* =========================================================================
-   Tienda Escorpiones de Belén · lógica del frontend (JS sin frameworks)
+   Tienda Escorpiones FC · lógica del frontend (JS sin frameworks)
    =========================================================================
 
    ▶ ÚNICA CONFIGURACIÓN DEL FRONTEND:
@@ -735,7 +735,7 @@ const DEMO = {
   ok: true,
   config: {
     sinpeNumero: '86038395', sinpeTitular: 'Escorpiones',
-    retiroLugar: 'Polideportivo de Belén', retiroHorario: 'Coordinamos el día y la hora por WhatsApp.',
+    retiroLugar: 'Polideportivo de Belén', retiroHorario: 'Lunes a viernes: de 9:00 a.m. a 12:00 p.m. y de 2:00 p.m. a 6:00 p.m.',
     whatsapp: '83655378', whatsappNombre: 'Antonio Rodríguez'
   },
   productos: [

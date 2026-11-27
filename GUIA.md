@@ -1,4 +1,4 @@
-# Guía paso a paso · Tienda Escorpiones de Belén
+# Guía paso a paso · Tienda Escorpiones FC
 
 Esta guía es para alguien sin conocimientos técnicos. Seguila en orden; la primera vez toma unos **30 minutos**.
 Hacelo desde una **computadora** (no desde el celular), con la sesión iniciada en la cuenta de Google del club
@@ -51,15 +51,14 @@ Los cambios en el Sheet se ven en la tienda **al recargar la página**. No hay q
 Volvé a la pestaña del Sheet y recargala. Ahora tiene 3 hojas:
 
 - **Pedidos**: vacía, con encabezados y la columna Estado con lista desplegable.
-- **Productos**: las 8 gorras a ₡20.000 con su stock actual.
-- **Config**: SINPE 8603-8395 a nombre de Escorpiones, tu correo, umbral 5, retiro y WhatsApp.
+- **Productos**: las 8 gorras a ₡20.000 (con el stock en 0).
+- **Config**: SINPE 8603-8395 a nombre de Escorpiones, tu correo, umbral 5, horario de retiro (lunes a viernes, de 9:00 a.m. a 12:00 p.m. y de 2:00 p.m. a 6:00 p.m.) y WhatsApp.
 
 También se crea en tu Drive la carpeta **Tienda Escorpiones / Comprobantes SINPE**, y aparece un menú nuevo
 **Tienda** en el Sheet.
 
-👉 **Revisá la hoja Config** y cambiá `RETIRO_HORARIO` por el horario real de retiro.
-👉 **Revisá el stock** en Productos. Se cargó el conteo del inventario del Hub (12 menos lo entregado), pero
-   ajustalo a lo que realmente hay disponible para vender.
+👉 **Ingresá el stock** en la hoja Productos (columna **Stock**). Viene en **0**, así que mientras no lo llenés
+   todas las gorras salen como **Agotado** y nadie puede comprarlas.
 
 ## Paso 4 · Publicar el backend como "Aplicación web"
 
