@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tienda Oficial · Escorpiones de Belén</title>
+  <meta name="description" content="Tienda oficial de Escorpiones de Belén. Gorras y merch del club. Pagá con SINPE Móvil y retirá en el Polideportivo de Belén.">
+  <meta name="theme-color" content="#003399">
+  <link rel="canonical" href="https://escorpionescomercial.github.io/tienda/">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Open Graph (WhatsApp, Facebook, Instagram) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CR">
+  <meta property="og:site_name" content="Escorpiones de Belén">
+  <meta property="og:title" content="Tienda Oficial · Escorpiones de Belén">
+  <meta property="og:description" content="Gorras y merch oficial del club. Pagá con SINPE Móvil y retirá en el Polideportivo de Belén.">
+  <meta property="og:url" content="https://escorpionescomercial.github.io/tienda/">
+  <meta property="og:image" content="https://escorpionescomercial.github.io/tienda/img/marca/og-tienda.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Escudo de Escorpiones de Belén · Tienda oficial">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://script.google.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SportsOrganization","name":"Escorpiones de Belén","legalName":"Escorpiones S.A.D.","sport":"Soccer","url":"https://escorpionescomercial.github.io/tienda/","logo":"https://escorpionescomercial.github.io/tienda/img/marca/escudo-azul.png","address":{"@type":"PostalAddress","addressLocality":"Belén","addressRegion":"Heredia","addressCountry":"CR"}}
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+
+  <header class="barra">
+    <a class="marca" href="#" data-ir="catalogo" aria-label="Inicio de la tienda">
+      <img src="img/marca/escudo-amarillo.png" alt="" width="40" height="46">
+      <span><small>Tienda oficial</small>Escorpiones de Belén</span>
+    </a>
+    <button class="btn-carrito" type="button" data-abrir-carrito aria-label="Abrir carrito">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h-2a1 1 0 0 0 0 2h1.2l2.1 9.1A2 2 0 0 0 10.3 17H18a1 1 0 0 0 0-2h-7.7l-.3-1.3h8.3a2 2 0 0 0 1.9-1.5l1.3-5A1 1 0 0 0 20.5 6H8.1l-.2-1.2A1 1 0 0 0 7 4Zm3 15.5a1.5 1.5 0 1 0 3 0 1.5 1.5 0 0 0-3 0Zm6 0a1.5 1.5 0 1 0 3 0 1.5 1.5 0 0 0-3 0Z"/></svg>
+      <span class="contador" data-contador hidden>0</span>
+    </button>
+  </header>
+
+  <main id="contenido">
+    <!-- ================= CATÁLOGO ================= -->
+    <section class="vista" data-vista="catalogo">
+      <div class="hero">
+        <h1>Merch oficial <span>del Escorpión</span></h1>
+        <p>Pagá con <strong>SINPE Móvil</strong> y retirá en el <strong>Polideportivo de Belén</strong>.</p>
+      </div>
+      <div class="demo-aviso" data-demo hidden>
+        Modo demostración: falta conectar la tienda con Google Sheets. Los pedidos no se registran.
+      </div>
+      <nav class="filtros" data-filtros aria-label="Categorías" hidden></nav>
+      <div class="grid" data-grid aria-live="polite">
+        <div class="cargando"><span class="spinner"></span>Cargando productos…</div>
+      </div>
+    </section>
+
+    <!-- ================= CHECKOUT ================= -->
+    <section class="vista" data-vista="pagar" hidden>
+      <div class="contenedor-estrecho">
+        <button type="button" class="volver" data-ir="catalogo">← Seguir comprando</button>
+        <h1 class="titulo">Finalizar pedido</h1>
+
+        <div class="tarjeta">
+          <h2>Tu pedido</h2>
+          <div data-resumen></div>
+        </div>
+
+        <form class="tarjeta" data-form novalidate>
+          <h2>1. Tus datos</h2>
+          <label class="campo">
+            <span>Nombre completo</span>
+            <input name="nombre" autocomplete="name" required maxlength="120" placeholder="Ej.: María Fernández Rojas">
+            <em class="error-campo"></em>
+          </label>
+          <label class="campo">
+            <span>Cédula o DIMEX</span>
+            <input name="cedula" inputmode="numeric" required maxlength="16" placeholder="Ej.: 1-1234-0567">
+            <em class="error-campo"></em>
+          </label>
+          <div class="fila-2">
+            <label class="campo">
+              <span>Teléfono</span>
+              <input name="telefono" type="tel" inputmode="numeric" autocomplete="tel-national" required maxlength="12" placeholder="8888-8888">
+              <em class="error-campo"></em>
+            </label>
+            <label class="campo">
+              <span>Correo electrónico</span>
+              <input name="correo" type="email" inputmode="email" autocomplete="email" required maxlength="120" placeholder="tucorreo@ejemplo.com">
+              <em class="error-campo"></em>
+            </label>
+          </div>
+          <!-- Campo trampa para bots: no lo llene -->
+          <input class="trampa" name="sitioWeb" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <h2>2. Entrega</h2>
+          <label class="opcion">
+            <input type="radio" name="entrega" value="retiro" checked>
+            <span><strong>Retiro en <span data-cfg="retiroLugar">Polideportivo de Belén</span></strong>
+              <small data-cfg="retiroHorario"></small></span>
+          </label>
+
+          <h2>3. Pago por SINPE Móvil</h2>
+          <div class="pago">
+            <div class="pago-monto"><small>Monto a transferir</small><strong data-total-pago>₡0</strong></div>
+            <div class="pago-datos">
+              <div><small>Número SINPE Móvil</small><strong class="sinpe" data-cfg="sinpeNumero">—</strong></div>
+              <button type="button" class="btn btn-sec btn-copiar" data-copiar>Copiar número</button>
+            </div>
+            <div class="pago-titular"><small>A nombre de</small><strong data-cfg="sinpeTitular">—</strong></div>
+            <ol class="pasos">
+              <li>Abrí la app de tu banco y hacé un SINPE Móvil por el <strong>monto exacto</strong>.</li>
+              <li>Tomale una captura de pantalla al comprobante.</li>
+              <li>Adjuntala aquí abajo y enviá tu pedido.</li>
+            </ol>
+          </div>
+
+          <h2>4. Comprobante de SINPE</h2>
+          <label class="subir" data-zona-subir>
+            <input type="file" name="comprobante" accept="image/jpeg,image/png,image/heic,image/heif,application/pdf,.heic,.heif,.pdf" data-archivo>
+            <span class="subir-texto">
+              <strong>Tocá para adjuntar el comprobante</strong>
+              <small>Captura de pantalla (JPG, PNG, HEIC) o PDF · máx. 5 MB</small>
+            </span>
+          </label>
+          <div class="vista-previa" data-preview hidden></div>
+          <em class="error-campo" data-error-archivo></em>
+
+          <label class="check">
+            <input type="checkbox" name="acepta" required>
+            <span>Entiendo que mi pedido queda reservado al verificar el pago.</span>
+          </label>
+          <em class="error-campo" data-error-acepta></em>
+
+          <div class="error-general" data-error-general hidden role="alert"></div>
+
+          <button type="submit" class="btn btn-pri btn-grande" data-enviar>Enviar pedido</button>
+          <p class="nota">Tus datos solo se usan para gestionar tu pedido.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= CONFIRMACIÓN ================= -->
+    <section class="vista" data-vista="listo" hidden>
+      <div class="contenedor-estrecho confirmacion">
+        <div class="check-grande" aria-hidden="true">✓</div>
+        <h1>¡Pedido recibido!</h1>
+        <p>Tu número de pedido es</p>
+        <div class="numero-pedido" data-numero>ESC-0000</div>
+        <p>Te enviamos un correo a <strong data-correo-cliente></strong> con el resumen.
+          <strong>Estamos verificando tu pago</strong> y te avisamos cuando tu pedido esté listo para retirar.</p>
+        <div class="tarjeta retiro">
+          <strong>📍 Retiro en <span data-cfg="retiroLugar">Polideportivo de Belén</span></strong>
+          <span data-cfg="retiroHorario"></span>
+          <span>Presentá tu <strong>cédula</strong> y tu <strong>número de pedido</strong>.</span>
+        </div>
+        <p class="nota">¿No te llegó el correo? Revisá la carpeta de spam o promociones.</p>
+        <button type="button" class="btn btn-pri" data-ir="catalogo">Volver a la tienda</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= CARRITO (panel) ================= -->
+  <div class="velo" data-velo hidden></div>
+  <aside class="panel-carrito" data-panel aria-label="Carrito" aria-hidden="true">
+    <div class="panel-cab">
+      <h2>Tu carrito</h2>
+      <button type="button" class="cerrar" data-cerrar-carrito aria-label="Cerrar carrito">✕</button>
+    </div>
+    <div class="panel-items" data-items></div>
+    <div class="panel-pie">
+      <div class="total"><span>Total</span><strong data-total>₡0</strong></div>
+      <button type="button" class="btn btn-pri btn-grande" data-ir="pagar" data-ir-pagar>Continuar al pago</button>
+    </div>
+  </aside>
+
+  <!-- Barra inferior con el total (siempre visible si hay algo en el carrito) -->
+  <div class="barra-total" data-barra-total hidden>
+    <div><small data-barra-cant>0 artículos</small><strong data-total>₡0</strong></div>
+    <button type="button" class="btn btn-ama" data-abrir-carrito>Ver carrito</button>
+  </div>
+
+  <!-- Pantalla de envío -->
+  <div class="enviando" data-enviando hidden role="status" aria-live="assertive">
+    <div>
+      <span class="spinner grande"></span>
+      <strong data-enviando-texto>Enviando tu pedido…</strong>
+      <small>No cerrés esta página.</small>
+    </div>
+  </div>
+
+  <div class="aviso" data-aviso role="status" aria-live="polite" hidden></div>
+
+  <footer class="pie">
+    <a class="whatsapp" data-whatsapp href="https://wa.me/50683655378" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+      <span>¿Consultas? <strong data-cfg="whatsapp">8365-5378</strong></span>
+    </a>
+    <p><strong>Escorpiones de Belén</strong> · Escorpiones S.A.D.<br>
+      Pago únicamente por SINPE Móvil · Retiro en el Polideportivo de Belén</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
