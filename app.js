@@ -11,7 +11,7 @@
      correo, umbral de pocas unidades, retiro, WhatsApp) se edita en el
      Google Sheet, no aquí.
    ========================================================================= */
-const API_URL = '';
+const API_URL = 'https://script.google.com/macros/s/AKfycbzsk8_1tIG4aib2FHcGfS_dHIDX3EGxCtHSg9nGBQmP3eZfp1nM099pTKLpdpemIkqTZA/exec';
 
 /* ------------------------------------------------------------------------ */
 
