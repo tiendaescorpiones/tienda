@@ -217,8 +217,9 @@ form .btn-grande { margin-top: 18px; }
 
 /* ---------- Pie ---------- */
 .pie { text-align: center; padding: 24px 16px 32px; color: var(--gris); font-size: .82rem; }
-.whatsapp { display: inline-flex; align-items: center; gap: 8px; background: #25d366; color: #fff; text-decoration: none; padding: 10px 16px; border-radius: 999px; font-weight: 600; margin-bottom: 14px; }
-.whatsapp svg { width: 22px; fill: #fff; }
+.pie p { margin: 0 0 6px; }
+.pie-ayuda { font-size: .76rem; }
+.pie-ayuda a { color: var(--gris); text-decoration: underline; }
 
 /* ---------- Pantallas grandes ---------- */
 @media (min-width: 640px) {

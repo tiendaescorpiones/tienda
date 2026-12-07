@@ -205,7 +205,7 @@ function pintarConfig() {
   });
   const wa = String(c.whatsapp || '').replace(/\D/g, '');
   if (wa.length === 8) {
-    $('[data-whatsapp]').href = 'https://wa.me/506' + wa + '?text=' + encodeURIComponent('¡Hola! Tengo una consulta sobre la tienda de Escorpiones.');
+    $('[data-whatsapp]').href = 'https://wa.me/506' + wa + '?text=' + encodeURIComponent('¡Hola! Tengo una consulta sobre mi pedido de la tienda de Escorpiones. Mi número de pedido es: ');
   }
   $('[data-demo]').hidden = !estado.modoDemo;
 }
