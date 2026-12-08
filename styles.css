@@ -72,7 +72,7 @@ button { cursor: pointer; }
 
 .producto { background: #fff; border-radius: var(--radio); box-shadow: var(--sombra); overflow: hidden; display: flex; flex-direction: column; }
 .producto-foto { position: relative; aspect-ratio: 1 / 1; background: radial-gradient(circle at 50% 40%, #fff 0%, #eef3fa 75%); }
-.producto-foto img { width: 100%; height: 100%; object-fit: contain; padding: 8px; transition: opacity .2s; }
+.producto-foto img { width: 100%; height: 100%; object-fit: cover; transition: opacity .2s; }
 .producto-foto img.cambiando { opacity: .3; }
 .etiqueta { position: absolute; left: 8px; top: 8px; padding: 4px 8px; border-radius: 6px; font-size: .72rem; font-weight: 800; line-height: 1.1; }
 .etiqueta.pocas { background: var(--amarillo); color: var(--azul); }
